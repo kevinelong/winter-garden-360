@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.log
+*.encoding.mp4
+work/visibility.exr
+work/proof.png
+work/holiday-proof.png
+work/turn-sector-*.png
